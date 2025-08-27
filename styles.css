@@ -1,0 +1,78 @@
+body {
+  margin: 0;
+  height: 100vh;
+  background: #000;
+  color: #FFD700;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-family: 'Georgia', serif;
+  text-align: center;
+  padding: 20px;
+}
+
+.container {
+  max-width: 700px;
+  width: 100%;
+}
+
+.logo-row {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 20px; /* espacio entre logo y engranajes */
+  margin-bottom: 20px;
+  flex-wrap: wrap; /* permite que se reacomode en móvil */
+}
+
+.logo {
+  max-width: 500px;
+  width: 100%;
+  height: auto;
+}
+
+.icon-spin {
+  font-size: 50px;
+  color: #FFD700;
+  animation: spin 3s linear infinite;
+}
+
+/* Texto */
+h1 {
+  font-size: 2rem;
+  margin: 10px 0;
+}
+
+p {
+  font-size: 1.2rem;
+  color: #ccc;
+}
+
+/* Animación engranaje */
+@keyframes spin {
+  100% { transform: rotate(360deg); }
+}
+
+/* 🔹 Responsive para pantallas chicas */
+@media (max-width: 600px) {
+  .logo-row {
+    flex-direction: column; /* logo y engranajes en columna */
+  }
+
+  .icon-spin {
+    font-size: 40px;
+    margin: 10px 0;
+  }
+
+  .logo {
+    max-width: 200px; /* logo un poco más chico en cel */
+  }
+
+  h1 {
+    font-size: 1.5rem;
+  }
+
+  p {
+    font-size: 1rem;
+  }
+}
